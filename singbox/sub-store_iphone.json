@@ -225,11 +225,13 @@
     },
     "experimental": {
         "cache_file": {
-            "enabled": true
+            "enabled": true,
+            "store_dns": true,
+            "store_fakeip": true
         }
     },
     "certificate": {
-        "store": "chrome"
+        "store": "system"
     },
     "log": {
         "disabled": false,
